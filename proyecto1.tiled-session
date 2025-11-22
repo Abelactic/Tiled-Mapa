@@ -1,0 +1,44 @@
+{
+    "Map/SizeTest": {
+        "height": 4300,
+        "width": 2
+    },
+    "activeFile": "Nombreeee.tmx",
+    "expandedProjectPaths": [
+        "."
+    ],
+    "fileStates": {
+        "Nombreeee.tmx": {
+            "scale": 0.75,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 604,
+                "y": 261.99999999999994
+            }
+        },
+        "Otros.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 2
+        },
+        "Suelo.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        }
+    },
+    "last.exportedFilePath": "C:/Users/abrah/OneDrive/Documentos/TiledMapsjaja",
+    "last.imagePath": "C:/Users/abrah/OneDrive/Imágenes",
+    "map.lastUsedExportFilter": "Archivos de mapas de Tiled (*.tmx *.xml)",
+    "map.lastUsedFormat": "tmx",
+    "openFiles": [
+        "Nombreeee.tmx",
+        "Suelo.tsx"
+    ],
+    "project": "proyecto1.tiled-project",
+    "recentFiles": [
+        "Otros.tsx",
+        "Suelo.tsx",
+        "Nombreeee.tmx"
+    ],
+    "tileset.lastUsedFormat": "tsx"
+}
